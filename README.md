@@ -1,4 +1,4 @@
-# SustainCast Fisheries: Predictive Analytics & Forecasting Web Application
+# SustainCast Fisheries: Predictive Analytics Web Application
 
 > **Academic Project Notice**: This project was developed as an individual project for the course **ST 3011: Statistical Programming**.
 
