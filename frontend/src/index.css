@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&family=Space+Grotesk:wght@700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1392ec;
+  --color-background-light: #f6f7f8;
+  --color-background-dark: #101a22;
+  --color-surface-dark: #192833;
+  --color-border-dark: #233948;
+  --color-text-secondary: #92b2c9;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Noto Sans", sans-serif;
+}
+
+body {
+  background-color: var(--color-background-light);
+  color: #0f172a;
+}
+.dark body {
+  background-color: var(--color-background-dark);
+  color: #f1f5f9;
+}
