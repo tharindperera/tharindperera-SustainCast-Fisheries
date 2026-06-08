@@ -1,4 +1,4 @@
-# SustainCast Fisheries: Predictive Analytics & Forecasting Web Application
+# SustainCast Fisheries: Predictive Analytics Web Application
 
 > **Academic Project Notice**: This project was developed as an individual project for the course **ST 3011: Statistical Programming**.
 
@@ -158,14 +158,3 @@ npm run dev
    * Click **Predict Net Profit** to invoke the backend CatBoost model and display the estimated profit, progress indicator, and trip recommendation status.
 
 ---
-
-## ⚠️ Important Note on Git / GitHub Upload
-
-The `.gitignore` file of this project contains a rule that ignores compiled `.pkl` files (such as `model_netProfit.pkl`). 
-
-To make sure anyone downloading the repository can run the application immediately without needing to run the generator script manually, you should force-add the trained model file to Git:
-
-```bash
-git add -f backend/model_netProfit.pkl
-```
-Alternatively, you can edit your `.gitignore` file to remove the `*.pkl` exclusion rule.
